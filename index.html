@@ -3,49 +3,48 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio Website</title>
+  <title>My Portfolio | Angel Ntakirutimana</title>
+
+  <!-- Styles -->
   <link rel="stylesheet" href="Style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
+  <link rel="icon" href="Images/favicon.ico" type="image/x-icon">
 </head>
+
 <body>
   <!-- Navbar -->
   <header>
-     
     <nav class="navbar">
-      <div class="hamburger" id="hamburger">
-      ☰
-    </div>
+      <div class="hamburger" id="hamburger">☰</div>
       <div class="logo">MyPortfolio</div>
       <ul class="nav-links">
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Project</a></li>
-        <li><a href="#skills">Skills</a></li>         
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#testimonials">Testimonials</a></li>
         <li><a href="#blog">Blogs</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    </header>
-    
-  <!-- Hero Section  -->
-<section id="home" class="hero">
-  <div class="hero-text">
-    <h1>Hello, I'm <span>Angel Ntakirutimana</span></h1>
-    <h2>Software Developer | Innovator</h2>
-    <p>I build impactful digital solutions through software development, cybersecurity, and innovation.</p>
-    <a href="#projects" class="btn">View My Work</a>
-  </div>
+  </header>
 
-  <div class="hero-img">
-    <img src="Images/AngelNtakirutimana.jpg.png" alt="Angel Ntakirutimana">
-  </div>
-</section>
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Hello, I'm <span>Angel Ntakirutimana</span></h1>
+      <h2>Software Developer | Innovator</h2>
+      <p>I build impactful digital solutions through software development, cybersecurity, and innovation.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
 
+    <div class="hero-img">
+      <img src="Images/AngelNtakirutimana.jpg.png" alt="Angel Ntakirutimana">
+    </div>
+  </section>
 
-  <!--About Section-->
+  <!-- About Section -->
   <section id="about" class="about">
     <div class="about-img">
       <img src="Images/AngelNtakirutimana.jpg.png" alt="About Me">
@@ -53,314 +52,222 @@
     <div class="about-text">
       <h2>About <span>Me</span></h2>
       <p>
-        I’m a final-year Computer Science student and aspiring software developer.  
-        I’ve gained experience through internships, academic projects, and innovation programs.  
-        My journey spans from **networking & system maintenance at REG**, to building 
-        solutions like a **Smart Irrigation System** for farmers, and working on 
-        **mobile & web applications** with Java, Django, and JavaScript.  
+        I’m an undergraduate Computer Science student and aspiring software developer. 
+        I’ve gained experience through internships, academic projects, and innovation programs.
+        My journey includes networking & system maintenance at REG and working on mobile 
+        & web applications using Java, Django, and JavaScript. 
         I’m passionate about creating solutions that blend technology with social impact.
       </p>
-      <a href="cv.pdf" class="btn" download>Download CV</a>
+
+      <!-- ✅ Working Download CV Button -->
+      <a href="assets/cv.pdf" class="btn download-cv">📄 Download CV</a>
     </div>
   </section>
-  
-  <!--Projects Section -->
-<section id="projects" class="projects">
-  <h2>My Projects</h2>
 
-  <!-- Filter Buttons -->
-  <div class="filter-buttons">
-    <button class="filter-btn active" onclick="filterProjects('all')">All</button>
-    <button class="filter-btn" onclick="filterProjects('web')">Web</button>
-    <button class="filter-btn" onclick="filterProjects('mobile')">Mobile</button>
-    <button class="filter-btn" onclick="filterProjects('ai')">AI</button>
-  </div>
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
 
-  <!-- Project Grid -->
-  <div class="project-grid">
-    <div class="project-card web">
-      <img src="Images/potifolioP.jpg" alt="Project 1">
-      <h3>Portfolio Website</h3>
-      <p>A personal website built with HTML, CSS, and JavaScript.</p>
-       <a href="#">GitHub</a>
+    <div class="filter-buttons">
+      <button class="filter-btn active" onclick="filterProjects('all')">All</button>
+      <button class="filter-btn" onclick="filterProjects('web')">Web</button>
+      <button class="filter-btn" onclick="filterProjects('mobile')">Mobile</button>
+      <button class="filter-btn" onclick="filterProjects('ai')">AI</button>
     </div>
 
-    <div class="project-card mobile">
-      <img src="Images/HotelM.jpg" alt="Project 2">
-      <h3>Hotel Booking App</h3>
-      <p>Android app for hotel room management using Java.</p>
-      <a href="#">Live Demo</a> 
-    </div>
-
-    <div class="project-card ai">
-      <img src="/Images/irrigt.jpg" alt="Project 3">
-      <h3>Smart Irrigation System</h3>
-      <p>IoT + AI system to optimize water usage in agriculture.</p>
-      <a href="#">Live Demo</a> 
-    </div>
-
-    <div class="project-card web">
-      <img src="/Images/eventplan.jpg" alt="Project 4">
-      <h3>Event Management System</h3>
-      <p>Django-based system for managing events & registrations.</p>
-       <a href="#">GitHub</a>
-    </div>
-    <div class="project-card web">
-      <img src="/Images/Bustracking.jpg" alt="Project 4">
-      <h3>Bus Powered Seat Tracking System</h3>
-      <p>Developed a smart system to monitor bus seat occupancy using sensors and digital tracking. The system ensures efficient passenger management by displaying available seats in real-time..</p>
-      <a href="#">GitHub</a>
-    </div>
-    <div class="project-card web">
-      <img src="/Images/quizApp.jpg" alt="Project 4">
-      <h3>Quiz Application (JavaScript, HTML, CSS)</h3>
-      <p>Self-taught project, Focused on interactivity using JavaScript.
-         Helped you learn frontend skills.</p>
-      <a href="#">GitHub</a> 
-    </div>
-  </div>
-</section>
-
-  <!--Skills Section-->
-<section id="skills" class="skills">
-  <h2>My Skills</h2>
-
-  <div class="skills-container">
-    
-    <!-- Frontend Skills -->
-    <div class="skills-group">
-      <h3>Frontend</h3>
-      <div class="skill">
-        <span>HTML</span>
-        <div class="progress"><div class="progress-bar" style="width: 95%"></div></div>
+    <div class="project-grid">
+      <div class="project-card web">
+        <img src="Images/potifolioP.jpg" alt="Portfolio Website">
+        <h3>Portfolio Website</h3>
+        <p>A personal website built with HTML, CSS, and JavaScript.</p>
+        <a href="#">GitHub</a>
       </div>
-      <div class="skill">
-        <span>CSS</span>
-        <div class="progress"><div class="progress-bar" style="width: 90%"></div></div>
+
+      <div class="project-card mobile">
+        <img src="Images/HotelM.jpg" alt="Hotel Booking App">
+        <h3>Hotel Booking App</h3>
+        <p>Android app for hotel room management using Java.</p>
+        <a href="#">Live Demo</a> 
       </div>
-      <div class="skill">
-        <span>JavaScript</span>
-        <div class="progress"><div class="progress-bar" style="width: 80%"></div></div>
+
+      <div class="project-card web">
+        <img src="Images/eventplan.jpg" alt="Event Management System">
+        <h3>Event Management System</h3>
+        <p>Django-based system for managing events & registrations.</p>
+        <a href="#">GitHub</a>
+      </div>
+
+      <div class="project-card web">
+        <img src="Images/Bustracking.jpg" alt="Bus Seat Tracking System">
+        <h3>Bus Powered Seat Tracking System</h3>
+        <p>Developed a smart system to monitor bus seat occupancy using sensors and digital tracking. The system ensures efficient passenger management by displaying available seats in real-time.</p>
+        <a href="#">GitHub</a>
+      </div>
+
+      <div class="project-card web">
+        <img src="Images/quizApp.jpg" alt="Quiz Application">
+        <h3>Quiz Application (JavaScript, HTML, CSS)</h3>
+        <p>Self-taught project focused on interactivity using JavaScript. Helped improve frontend skills.</p>
+        <a href="#">GitHub</a>
       </div>
     </div>
+  </section>
 
-    <!-- Backend Skills -->
-    <div class="skills-group">
-      <h3>Backend</h3>
-      <div class="skill">
-        <span>Python (Django)</span>
-        <div class="progress"><div class="progress-bar" style="width: 85%"></div></div>
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+      <div class="skills-group">
+        <h3>Frontend</h3>
+        <div class="skill"><span>HTML</span><div class="progress"><div class="progress-bar" style="width: 95%"></div></div></div>
+        <div class="skill"><span>CSS</span><div class="progress"><div class="progress-bar" style="width: 90%"></div></div></div>
+        <div class="skill"><span>JavaScript</span><div class="progress"><div class="progress-bar" style="width: 80%"></div></div></div>
       </div>
-      <div class="skill">
-        <span>Java (Spring Boot / Android)</span>
-        <div class="progress"><div class="progress-bar" style="width: 75%"></div></div>
+
+      <div class="skills-group">
+        <h3>Backend</h3>
+        <div class="skill"><span>Python (Django)</span><div class="progress"><div class="progress-bar" style="width: 85%"></div></div></div>
+        <div class="skill"><span>Java (Spring Boot / Android)</span><div class="progress"><div class="progress-bar" style="width: 75%"></div></div></div>
+        <div class="skill"><span>Node.js</span><div class="progress"><div class="progress-bar" style="width: 70%"></div></div></div>
       </div>
-      <div class="skill">
-        <span>Node.js</span>
-        <div class="progress"><div class="progress-bar" style="width: 70%"></div></div>
+
+      <div class="skills-group">
+        <h3>Design</h3>
+        <div class="skill"><span>Figma</span><div class="progress"><div class="progress-bar" style="width: 85%"></div></div></div>
+        <div class="skill"><span>UI/UX</span><div class="progress"><div class="progress-bar" style="width: 75%"></div></div></div>
+        <div class="skill"><span>Canva</span><div class="progress"><div class="progress-bar" style="width: 70%"></div></div></div>
       </div>
     </div>
+  </section>
 
-    <!-- Design Skills -->
-    <div class="skills-group">
-      <h3>Design</h3>
-      <div class="skill">
-        <span>Figma</span>
-        <div class="progress"><div class="progress-bar" style="width: 85%"></div></div>
-      </div>
-      <div class="skill">
-        <span>UI/UX</span>
-        <div class="progress"><div class="progress-bar" style="width: 75%"></div></div>
-      </div>
-      <div class="skill">
-        <span>Canva</span>
-        <div class="progress"><div class="progress-bar" style="width: 70%"></div></div>
-      </div>
-    </div>
-
-  </div>
-  <div class="skills-btn">
-    <a href="files/My_CV.pdf" target="_blank" class="btn">More (View CV)</a>
-  </div>
-</section>
-
-
-  <!-- Experience Section-->
- <section id="experience"class="experience-section">
+  <!-- Experience Section -->
+  <section id="experience" class="experience-section">
     <h2>My <span>Experiences</span></h2>
-    <p>I’m student at University of</p>
-
     <div class="experience-cards">
       <div class="card">
-        <p class="date">June-2021 - Present</p>
+        <p class="date">June 2021 - Present</p>
         <h3>UX/UI Designer</h3>
         <p class="tool">Software Development & UI Design</p>
         <p class="description">
-         Developed projects including an Event Management System, 
-         Quiz App, and Portfolio Website, improving coding, UI/UX design, 
-         problem-solving, and teamwork skills.
+          Developed projects including an Event Management System, Quiz App, and Portfolio Website, 
+          improving coding, UI/UX design, problem-solving, and teamwork skills.
         </p>
       </div>
 
       <div class="card">
-        <p class="date">June-2024 - 2025</p>
-        <h3>Innovation, IoT & Interface Design</h3>
-        <p class="tool">IOT tools & Etc</p>
+        <p class="date">June 2021 - Present</p>
+        <h3>Innovation & Technical Projects</h3>
+        <p class="tool">IoT & Web Tools</p>
         <p class="description">
-         Created Smart Irrigation System and Bus Seat Tracking System, 
-         integrating IoT, real-time monitoring, and user-friendly interfaces
-         for efficient operation and visualization.
+          Worked on projects integrating real-time monitoring and interactive interfaces, 
+          gaining practical experience in software development, web applications, and problem-solving.
         </p>
       </div>
 
       <div class="card">
-        <p class="date">June-2021 - 2024</p>
+        <p class="date">June 2021 - Present</p>
         <h3>Professional, Volunteer & Technical Experience</h3>
-        <p class="tool">Tecnical tools</p>
+        <p class="tool">Technical Tools</p>
         <p class="description">
           At REG, gained networking and IT maintenance expertise; 
-          Babil Program volunteering enhanced communication, 
+          volunteering with Babil Program enhanced communication, 
           service delivery, teamwork, and user-centered system support skills.
         </p>
       </div>
     </div>
     <div class="skills-btn">
-    <a href="files/My_CV.pdf" target="_blank" class="btn">More (View CV)</a>
-  </div>
+      <a href="assets/cv.pdf" target="_blank" class="btn">More (View CV)</a>
+    </div>
   </section>
-  <!-- Blog Section -->
- 
-<section id="blog" class="blog">
-  <h2>My Blog</h2>
 
-  <div class="blog-container">
-
-    <!-- Blog Card 1 -->
-    <div class="blog-card">
-      <img src="Images/cybersec.jpg" alt="Blog 1">
-      <div class="blog-content">
-        <span class="category">Cybersecurity</span>
-        <h3>Understanding Data Protection in 2025</h3>
-        <p>Explore the importance of safeguarding personal and organizational data in the digital era...</p>
-        <a href="blog-post1.html" class="btn">Read More</a>
-      </div>
-    </div>
-
-    <!-- Blog Card 2 -->
-    <div class="blog-card">
-      <img src="Images/coding.jpg" alt="Blog 2">
-      <div class="blog-content">
-        <span class="category">Software Development</span>
-        <h3>Building Scalable Web Apps</h3>
-        <p>A practical approach to designing and deploying web applications that can handle growth effectively...</p>
-        <a href="blog-post2.html" class="btn">Read More</a>
-      </div>
-    </div>
-
-    <!-- Blog Card 3 -->
-    <div class="blog-card">
-      <img src="Images/Ai.jpg" alt="Blog 3">
-      <div class="blog-content">
-        <span class="category">AI & ML</span>
-        <h3>The Future of AI in Africa</h3>
-        <p>Discover how artificial intelligence is shaping industries, education, and opportunities across Africa...</p>
-        <a href="blog-post3.html" class="btn">Read More</a>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-
+  <!-- Testimonials Section -->
   <section id="testimonials" class="testimonials">
-  <h2>Testimonials</h2>
+    <h2>Testimonials</h2>
 
-  <div class="testimonial-container">
+    <div class="testimonial-container">
 
-    <div class="testimonial-card">
-      <p>Angelique is a talented software developer with a unique ability to blend creativity with technical expertise. Her dedication and leadership skills made a real difference in our project.</p>
-      <div class="testimonial-author">
-        <img src="Images/ken1.avif" alt="Client 1">
-        <div>
-          <h4>Kenned Gad</h4>
-          <span>Software Engineer</span>
+      <div class="testimonial-card">
+        <p>Angelique is a talented software developer with a unique ability to blend creativity with technical expertise. Her dedication and leadership skills made a real difference in our projects.</p>
+        <div class="testimonial-author">
+          <img src="Images/ken1.avif" alt="Client 1">
+          <div>
+            <h4>Kenned Gad</h4>
+            <span>Software Engineer</span>
+          </div>
         </div>
       </div>
-    </div>
 
-    <div class="testimonial-card">
-      <p>Her strong problem-solving skills and attention to detail are remarkable. I was impressed by her work on smart irrigation and web systems.</p>
-      <div class="testimonial-author">
-        <img src="Images/ken2.avif" alt="Client 2">
-        <div>
-          <h4>Betty kelly</h4>
-          <span>Project Manager</span>
+      <div class="testimonial-card">
+        <p>Her strong problem-solving skills and attention to detail are remarkable. I was impressed by her work on web and mobile applications.</p>
+        <div class="testimonial-author">
+          <img src="Images/ken2.avif" alt="Client 2">
+          <div>
+            <h4>Betty Kelly</h4>
+            <span>Project Manager</span>
+          </div>
         </div>
       </div>
-    </div>
 
-    <div class="testimonial-card">
-      <p>Angelique’s leadership as a team manager was outstanding. She coordinated the team effectively, ensuring we met all deadlines.</p>
-      <div class="testimonial-author">
-        <img src="Images/Pink Wallpaper Girly.jpg" alt="Client 3">
-        <div>
-          <h4>Emil denny</h4>
-          <span>Teammate</span>
+      <div class="testimonial-card">
+        <p>Angelique’s leadership as a team manager was outstanding. She coordinated the team effectively, ensuring we met all deadlines.</p>
+        <div class="testimonial-author">
+          <img src="Images/Pink Wallpaper Girly.jpg" alt="Client 3">
+          <div>
+            <h4>Emil Denny</h4>
+            <span>Teammate</span>
+          </div>
         </div>
       </div>
+
     </div>
+  </section>
 
-  </div>
-</section>
-
-  <!-- Contact -->
+  <!-- Contact Section -->
   <section id="contact" class="contact">
-    <h2><span>My</span>Contact</h2>
-  <section id="contact" class="contact">
+    <h2><span>My</span> Contact</h2>
     <div class="contactid">
-    <div class="contact-info">
-      <h3>Let's Talk</h3>
-      <p> <i class="fab fa-github"></i>ntakirutimanaa@16gmail.com</p>
-      <p><i class="fab fa-whatsapp"></i>Phone:+250789092207</p>
-    </div>
-    <form class="contact-form">
-      <input type="text" placeholder="Your Name" required>
-      <input type="email" placeholder="Your Email" required>
-      <textarea placeholder="Your Message" required></textarea>
-      <button type="submit" class="btn">Send Message</button>
-    </form>
+      <div class="contact-info">
+        <h3>Let's Talk</h3>
+        <p><i class="fab fa-github"></i> ntakirutimanaa16@gmail.com</p>
+        <p><i class="fab fa-whatsapp"></i> Phone: +250789092207</p>
+      </div>
+
+      <form id="contact-form" class="contact-form" action="https://formspree.io/f/manpbqwz" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="_replyto" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
     </div>
   </section>
 
   <!-- Footer -->
   <footer>
-  <div class="footer-container">
-    <!-- Left side -->
-    <div class="footer-left">
-      <p>My social media links:</p>
-      <div class="social-icons">
-        <a href="#"><i class="fab fa-linkedin"></i></a>
-        <a href="#"><i class="fab fa-whatsapp"></i></a>
-        <a href="#"><i class="fab fa-twitter"></i></a>
-        <a href="mailto:example@email.com"><i class="fas fa-envelope"></i></a>
+    <div class="footer-container">
+      <div class="footer-left">
+        <p>My social media links:</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="mailto:example@email.com"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <p>More projects I've worked on</p>
+        <a href="https://github.com/ntakirutimana215" target="_blank">
+          <i class="fab fa-github"></i> @ntakirutimana215
+        </a>
       </div>
     </div>
 
-    <!-- Right side -->
-    <div class="footer-right">
-      <p>More projects I've worked on</p>
-      <a href="https://github.com/mtakurinimana215" target="_blank">
-        <i class="fab fa-github"></i> @mtakurinimana215
-      </a>
+    <div class="footer-bottom">
+      <p>© 2025 Angelique | All rights reserved.</p>
     </div>
-  </div>
+  </footer>
 
-  <!-- Bottom -->
-  <div class="footer-bottom">
-    <p>© 2025 Angelique | All rights reserved.</p>
-  </div>
-</footer>
-<script src="script.js"></script>
-
+  <!-- JS -->
+  <script src="script.js"></script>
 </body>
 </html>
